@@ -1,17 +1,17 @@
 {
   "versions": {
-    "v1.0.1": 116,
-    "v1.0.0": 91,
-    "v1.0.0-beta.5": 90,
-    "v1.0.0-beta.4": 93,
-    "v1.0.0-beta.3": 68,
-    "v1.0.0-beta.1": 69
+    "v1.0.1": 124,
+    "v1.0.0": 99,
+    "v1.0.0-beta.5": 98,
+    "v1.0.0-beta.4": 101,
+    "v1.0.0-beta.3": 74,
+    "v1.0.0-beta.1": 75
   },
   "platforms": {
-    "MacOS (ARM64)": 69,
-    "Linux (x64)": 137,
-    "Windows (x64)": 117,
-    "MacOS (x64)": 68,
-    "Linux (ARM64)": 11
+    "MacOS (ARM64)": 75,
+    "Linux (x64)": 148,
+    "Windows (x64)": 126,
+    "MacOS (x64)": 74,
+    "Linux (ARM64)": 12
   }
 }

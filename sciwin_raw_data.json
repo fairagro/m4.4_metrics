@@ -4,27 +4,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 19
+        "downloads": 20
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 19
+        "downloads": 20
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 15
+        "downloads": 16
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 26
+        "downloads": 27
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 33
+        "downloads": 34
       },
       {
         "name": "source.tar.gz",
-        "downloads": 15
+        "downloads": 16
       }
     ]
   },
@@ -33,27 +33,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 13
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 13
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 13
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
         "downloads": 14
       },
       {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 14
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 14
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 15
+      },
+      {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 18
+        "downloads": 19
       },
       {
         "name": "source.tar.gz",
-        "downloads": 13
+        "downloads": 14
       }
     ]
   },
@@ -62,27 +62,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 12
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 12
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 12
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 12
-      },
-      {
-        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
         "downloads": 13
       },
       {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 13
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 13
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 13
+      },
+      {
+        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
+        "downloads": 14
+      },
+      {
         "name": "source.tar.gz",
-        "downloads": 12
+        "downloads": 13
       }
     ]
   },
@@ -91,27 +91,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 14
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 14
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 14
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 14
-      },
-      {
-        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
         "downloads": 15
       },
       {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 15
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 15
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 15
+      },
+      {
+        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
+        "downloads": 16
+      },
+      {
         "name": "source.tar.gz",
-        "downloads": 14
+        "downloads": 15
       }
     ]
   },
@@ -120,27 +120,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 13
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 13
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 13
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 15
-      },
-      {
-        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
         "downloads": 14
       },
       {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 14
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 14
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 16
+      },
+      {
+        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
+        "downloads": 15
+      },
+      {
         "name": "source.tar.gz",
-        "downloads": 13
+        "downloads": 14
       }
     ]
   },
@@ -149,27 +149,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 13
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 13
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 13
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 13
-      },
-      {
-        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
         "downloads": 14
       },
       {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 14
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 14
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 14
+      },
+      {
+        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
+        "downloads": 15
+      },
+      {
         "name": "source.tar.gz",
-        "downloads": 13
+        "downloads": 14
       }
     ]
   },
@@ -178,27 +178,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 12
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 12
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 12
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 14
-      },
-      {
-        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
         "downloads": 13
       },
       {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 13
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 13
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 15
+      },
+      {
+        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
+        "downloads": 14
+      },
+      {
         "name": "source.tar.gz",
-        "downloads": 12
+        "downloads": 13
       }
     ]
   },
@@ -207,27 +207,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 13
+        "downloads": 14
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 13
+        "downloads": 14
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 13
+        "downloads": 14
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 17
+        "downloads": 18
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 16
+        "downloads": 17
       },
       {
         "name": "source.tar.gz",
-        "downloads": 13
+        "downloads": 14
       }
     ]
   },
@@ -236,27 +236,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 13
+        "downloads": 14
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 13
+        "downloads": 14
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 13
+        "downloads": 14
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 15
+        "downloads": 16
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 15
+        "downloads": 16
       },
       {
         "name": "source.tar.gz",
-        "downloads": 13
+        "downloads": 14
       }
     ]
   },
@@ -265,27 +265,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 18
+        "downloads": 19
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 17
+        "downloads": 18
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 21
+        "downloads": 22
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 28
+        "downloads": 29
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 26
+        "downloads": 27
       },
       {
         "name": "source.tar.gz",
-        "downloads": 14
+        "downloads": 15
       }
     ]
   },
@@ -294,27 +294,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 27
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 17
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 20
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 20
-      },
-      {
-        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
         "downloads": 28
       },
       {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 18
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 21
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 21
+      },
+      {
+        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
+        "downloads": 29
+      },
+      {
         "name": "source.tar.gz",
-        "downloads": 17
+        "downloads": 18
       }
     ]
   },
@@ -323,27 +323,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 18
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
         "downloads": 19
       },
       {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 20
+      },
+      {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 17
+        "downloads": 18
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 41
+        "downloads": 42
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 62
+        "downloads": 63
       },
       {
         "name": "source.tar.gz",
-        "downloads": 17
+        "downloads": 18
       }
     ]
   },
@@ -352,27 +352,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 18
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 17
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 18
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
         "downloads": 19
       },
       {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 18
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 19
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 20
+      },
+      {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 30
+        "downloads": 31
       },
       {
         "name": "source.tar.gz",
-        "downloads": 14
+        "downloads": 15
       }
     ]
   },
@@ -381,27 +381,27 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 19
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 17
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 16
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 18
-      },
-      {
-        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
         "downloads": 20
       },
       {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 18
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 17
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 19
+      },
+      {
+        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
+        "downloads": 21
+      },
+      {
         "name": "source.tar.gz",
-        "downloads": 16
+        "downloads": 17
       }
     ]
   },
@@ -410,31 +410,31 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 17
+        "downloads": 18
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 15
+        "downloads": 16
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 15
+        "downloads": 16
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.msi",
-        "downloads": 16
+        "downloads": 17
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 16
+        "downloads": 17
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 21
+        "downloads": 22
       },
       {
         "name": "source.tar.gz",
-        "downloads": 15
+        "downloads": 16
       }
     ]
   },
@@ -443,31 +443,31 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 13
+        "downloads": 14
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 13
+        "downloads": 14
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 13
+        "downloads": 14
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.msi",
-        "downloads": 14
+        "downloads": 15
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 14
+        "downloads": 15
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 19
+        "downloads": 20
       },
       {
         "name": "source.tar.gz",
-        "downloads": 13
+        "downloads": 14
       }
     ]
   },
@@ -476,31 +476,31 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 16
+        "downloads": 17
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 19
+        "downloads": 20
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 16
+        "downloads": 17
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.msi",
-        "downloads": 19
+        "downloads": 20
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 19
+        "downloads": 20
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 21
+        "downloads": 22
       },
       {
         "name": "source.tar.gz",
-        "downloads": 20
+        "downloads": 21
       }
     ]
   },
@@ -509,39 +509,6 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 15
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 15
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 16
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.msi",
-        "downloads": 16
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 17
-      },
-      {
-        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 19
-      },
-      {
-        "name": "source.tar.gz",
-        "downloads": 15
-      }
-    ]
-  },
-  {
-    "tag": "v0.5.0",
-    "assets": [
-      {
-        "name": "s4n-aarch64-apple-darwin.tar.xz",
         "downloads": 16
       },
       {
@@ -550,7 +517,7 @@
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 16
+        "downloads": 17
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.msi",
@@ -558,40 +525,7 @@
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 19
-      },
-      {
-        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 19
-      },
-      {
-        "name": "source.tar.gz",
-        "downloads": 16
-      }
-    ]
-  },
-  {
-    "tag": "v0.4.0",
-    "assets": [
-      {
-        "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 16
-      },
-      {
-        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 16
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 16
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.msi",
-        "downloads": 16
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 17
+        "downloads": 18
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
@@ -604,11 +538,11 @@
     ]
   },
   {
-    "tag": "v0.3.0",
+    "tag": "v0.5.0",
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 19
+        "downloads": 17
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
@@ -624,15 +558,81 @@
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 19
+        "downloads": 20
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 23
+        "downloads": 20
       },
       {
         "name": "source.tar.gz",
+        "downloads": 17
+      }
+    ]
+  },
+  {
+    "tag": "v0.4.0",
+    "assets": [
+      {
+        "name": "s4n-aarch64-apple-darwin.tar.xz",
+        "downloads": 17
+      },
+      {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 17
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 17
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.msi",
+        "downloads": 17
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
         "downloads": 18
+      },
+      {
+        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
+        "downloads": 21
+      },
+      {
+        "name": "source.tar.gz",
+        "downloads": 17
+      }
+    ]
+  },
+  {
+    "tag": "v0.3.0",
+    "assets": [
+      {
+        "name": "s4n-aarch64-apple-darwin.tar.xz",
+        "downloads": 20
+      },
+      {
+        "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
+        "downloads": 18
+      },
+      {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 18
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.msi",
+        "downloads": 19
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 20
+      },
+      {
+        "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
+        "downloads": 24
+      },
+      {
+        "name": "source.tar.gz",
+        "downloads": 19
       }
     ]
   },
@@ -641,31 +641,31 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 17
+        "downloads": 18
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 16
-      },
-      {
-        "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 16
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.msi",
-        "downloads": 16
-      },
-      {
-        "name": "s4n-x86_64-pc-windows-msvc.zip",
         "downloads": 17
       },
       {
+        "name": "s4n-x86_64-apple-darwin.tar.xz",
+        "downloads": 17
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.msi",
+        "downloads": 17
+      },
+      {
+        "name": "s4n-x86_64-pc-windows-msvc.zip",
+        "downloads": 18
+      },
+      {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 19
+        "downloads": 20
       },
       {
         "name": "source.tar.gz",
-        "downloads": 16
+        "downloads": 17
       }
     ]
   },
@@ -674,31 +674,31 @@
     "assets": [
       {
         "name": "s4n-aarch64-apple-darwin.tar.xz",
-        "downloads": 19
+        "downloads": 20
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 17
+        "downloads": 18
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
-        "downloads": 17
+        "downloads": 18
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.msi",
-        "downloads": 17
+        "downloads": 18
       },
       {
         "name": "s4n-x86_64-pc-windows-msvc.zip",
-        "downloads": 23
+        "downloads": 24
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 38
+        "downloads": 39
       },
       {
         "name": "source.tar.gz",
-        "downloads": 17
+        "downloads": 18
       }
     ]
   }
