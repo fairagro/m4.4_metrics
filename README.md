@@ -8,7 +8,7 @@ The Metrics shown below have been calculated using the GitHub API for each of th
 SciWIn-Client helps users creating **Computational Workflows** in CWL. Detailed information about SciWIn-Client can be found in the [GitHub Repository](https://github.com/fairagro/sciwin).
 
 ### Downloads by Version
-SciWIn-Client currently has about 2661 overall downloads across all versions and operating systems. The latest version v2.0.1 currently has 136 downloads.
+SciWIn-Client currently has about 2665 overall downloads across all versions and operating systems. The latest version v2.0.1 currently has 138 downloads.
 
 
 ![downloads by version](sciwin_release.png)
@@ -16,7 +16,7 @@ SciWIn-Client currently has about 2661 overall downloads across all versions and
 
 | Version | Downloads |
 |---------|-----------|
-| v2.0.1 | 136|
+| v2.0.1 | 138|
 | v2.0.0 | 90|
 | v2.0.0-beta.5 | 79|
 | v2.0.0-beta.4 | 91|
@@ -38,11 +38,11 @@ SciWIn-Client currently has about 2661 overall downloads across all versions and
 | v0.4.0 | 124|
 | v0.3.0 | 138|
 | v0.2.0 | 124|
-| v0.1.0 | 157|
+| v0.1.0 | 159|
 
 
 ### Downloads by Operating System
-There are 915 downloads of the Linux build, 609 downloads of the Windows build and 772 downloads of the macOS build.
+There are 919 downloads of the Linux build, 609 downloads of the Windows build and 772 downloads of the macOS build.
 
 
 ![downloads by platform](sciwin_platform.png)
@@ -51,10 +51,10 @@ There are 915 downloads of the Linux build, 609 downloads of the Windows build a
 | Platform | Downloads |
 |---------|-----------|
 | MacOS (ARM64) | 395|
-| Linux (ARM64) | 376|
+| Linux (ARM64) | 378|
 | MacOS (x64) | 377|
 | Windows (x64) | 609|
-| Linux (x64) | 539|
+| Linux (x64) | 541|
 
 
 
@@ -64,7 +64,7 @@ There are 915 downloads of the Linux build, 609 downloads of the Windows build a
 SciWIn-Studio is the desktop application for SciWIn, available for Windows, macOS and Linux. Detailed information about SciWIn-Studio can be found in the [GitHub Repository](https://github.com/fairagro/sciwin_studio).
 
 ### Downloads by Version
-SciWIn-Studio currently has about 571 overall downloads across all versions and operating systems. The latest version v1.0.1 currently has 124 downloads.
+SciWIn-Studio currently has about 575 overall downloads across all versions and operating systems. The latest version v1.0.1 currently has 125 downloads.
 
 
 ![downloads by version](sciwin_studio_release.png)
@@ -72,16 +72,16 @@ SciWIn-Studio currently has about 571 overall downloads across all versions and 
 
 | Version | Downloads |
 |---------|-----------|
-| v1.0.1 | 124|
-| v1.0.0 | 99|
-| v1.0.0-beta.5 | 98|
-| v1.0.0-beta.4 | 101|
+| v1.0.1 | 125|
+| v1.0.0 | 100|
+| v1.0.0-beta.5 | 99|
+| v1.0.0-beta.4 | 102|
 | v1.0.0-beta.3 | 74|
 | v1.0.0-beta.1 | 75|
 
 
 ### Downloads by Operating System
-There are 160 downloads of the Linux build, 126 downloads of the Windows build and 149 downloads of the macOS build.
+There are 160 downloads of the Linux build, 130 downloads of the Windows build and 149 downloads of the macOS build.
 
 
 ![downloads by platform](sciwin_studio_platform.png)
@@ -91,14 +91,14 @@ There are 160 downloads of the Linux build, 126 downloads of the Windows build a
 |---------|-----------|
 | MacOS (ARM64) | 75|
 | Linux (x64) | 148|
-| Windows (x64) | 126|
+| Windows (x64) | 130|
 | MacOS (x64) | 74|
 | Linux (ARM64) | 12|
 
 
 
 ## Historical Download Chart
-The historical download chart below shows how the 3232 combined downloads across all tracked projects progressed over time, using the commited data of this repository.
+The historical download chart below shows how the 3240 combined downloads across all tracked projects progressed over time, using the commited data of this repository.
 
 
 ![downloads by date](history.png)

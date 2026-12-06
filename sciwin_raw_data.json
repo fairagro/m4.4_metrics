@@ -8,7 +8,7 @@
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 20
+        "downloads": 21
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
@@ -20,7 +20,7 @@
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 34
+        "downloads": 35
       },
       {
         "name": "source.tar.gz",
@@ -678,7 +678,7 @@
       },
       {
         "name": "s4n-aarch64-unknown-linux-gnu.tar.xz",
-        "downloads": 18
+        "downloads": 19
       },
       {
         "name": "s4n-x86_64-apple-darwin.tar.xz",
@@ -694,7 +694,7 @@
       },
       {
         "name": "s4n-x86_64-unknown-linux-gnu.tar.xz",
-        "downloads": 39
+        "downloads": 40
       },
       {
         "name": "source.tar.gz",
