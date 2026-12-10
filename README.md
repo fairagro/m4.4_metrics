@@ -8,7 +8,7 @@ The Metrics shown below have been calculated using the GitHub API for each of th
 SciWIn-Client helps users creating **Computational Workflows** in CWL. Detailed information about SciWIn-Client can be found in the [GitHub Repository](https://github.com/fairagro/sciwin).
 
 ### Downloads by Version
-SciWIn-Client currently has about 2968 overall downloads across all versions and operating systems. The latest version v2.0.1 currently has 150 downloads.
+SciWIn-Client currently has about 2969 overall downloads across all versions and operating systems. The latest version v2.0.1 currently has 151 downloads.
 
 
 ![downloads by version](sciwin_release.png)
@@ -16,7 +16,7 @@ SciWIn-Client currently has about 2968 overall downloads across all versions and
 
 | Version | Downloads |
 |---------|-----------|
-| v2.0.1 | 150|
+| v2.0.1 | 151|
 | v2.0.0 | 102|
 | v2.0.0-beta.5 | 91|
 | v2.0.0-beta.4 | 103|
@@ -42,7 +42,7 @@ SciWIn-Client currently has about 2968 overall downloads across all versions and
 
 
 ### Downloads by Operating System
-There are 1011 downloads of the Linux build, 682 downloads of the Windows build and 864 downloads of the macOS build.
+There are 1012 downloads of the Linux build, 682 downloads of the Windows build and 864 downloads of the macOS build.
 
 
 ![downloads by platform](sciwin_platform.png)
@@ -54,7 +54,7 @@ There are 1011 downloads of the Linux build, 682 downloads of the Windows build 
 | Linux (ARM64) | 424|
 | MacOS (x64) | 423|
 | Windows (x64) | 682|
-| Linux (x64) | 587|
+| Linux (x64) | 588|
 
 
 
@@ -98,7 +98,7 @@ There are 184 downloads of the Linux build, 153 downloads of the Windows build a
 
 
 ## Historical Download Chart
-The historical download chart below shows how the 3636 combined downloads across all tracked projects progressed over time, using the commited data of this repository.
+The historical download chart below shows how the 3637 combined downloads across all tracked projects progressed over time, using the commited data of this repository.
 
 
 ![downloads by date](history.png)
