@@ -8,7 +8,7 @@ The Metrics shown below have been calculated using the GitHub API for each of th
 SciWIn-Client helps users creating **Computational Workflows** in CWL. Detailed information about SciWIn-Client can be found in the [GitHub Repository](https://github.com/fairagro/sciwin).
 
 ### Downloads by Version
-SciWIn-Client currently has about 3263 overall downloads across all versions and operating systems. The latest version v2.0.1 currently has 163 downloads.
+SciWIn-Client currently has about 3270 overall downloads across all versions and operating systems. The latest version v2.0.1 currently has 165 downloads.
 
 
 ![downloads by version](sciwin_release.png)
@@ -16,7 +16,7 @@ SciWIn-Client currently has about 3263 overall downloads across all versions and
 
 | Version | Downloads |
 |---------|-----------|
-| v2.0.1 | 163|
+| v2.0.1 | 165|
 | v2.0.0 | 114|
 | v2.0.0-beta.5 | 103|
 | v2.0.0-beta.4 | 115|
@@ -27,8 +27,8 @@ SciWIn-Client currently has about 3263 overall downloads across all versions and
 | v1.2.1 | 112|
 | v1.2.0 | 154|
 | v1.1.0 | 159|
-| v1.0.0 | 204|
-| v0.8.0 | 146|
+| v1.0.0 | 205|
+| v0.8.0 | 150|
 | v0.7.0 | 136|
 | v0.6.1 | 151|
 | v0.6.0 | 135|
@@ -42,7 +42,7 @@ SciWIn-Client currently has about 3263 overall downloads across all versions and
 
 
 ### Downloads by Operating System
-There are 1104 downloads of the Linux build, 746 downloads of the Windows build and 956 downloads of the macOS build.
+There are 1111 downloads of the Linux build, 746 downloads of the Windows build and 956 downloads of the macOS build.
 
 
 ![downloads by platform](sciwin_platform.png)
@@ -54,7 +54,7 @@ There are 1104 downloads of the Linux build, 746 downloads of the Windows build 
 | Linux (ARM64) | 470|
 | MacOS (x64) | 469|
 | Windows (x64) | 746|
-| Linux (x64) | 634|
+| Linux (x64) | 641|
 
 
 
@@ -98,7 +98,7 @@ There are 208 downloads of the Linux build, 171 downloads of the Windows build a
 
 
 ## Historical Download Chart
-The historical download chart below shows how the 4019 combined downloads across all tracked projects progressed over time, using the commited data of this repository.
+The historical download chart below shows how the 4026 combined downloads across all tracked projects progressed over time, using the commited data of this repository.
 
 
 ![downloads by date](history.png)
