@@ -8,7 +8,7 @@ The Metrics shown below have been calculated using the GitHub API for each of th
 SciWIn-Client helps users creating **Computational Workflows** in CWL. Detailed information about SciWIn-Client can be found in the [GitHub Repository](https://github.com/fairagro/sciwin).
 
 ### Downloads by Version
-SciWIn-Client currently has about 3270 overall downloads across all versions and operating systems. The latest version v2.0.1 currently has 165 downloads.
+SciWIn-Client currently has about 3272 overall downloads across all versions and operating systems. The latest version v2.0.1 currently has 165 downloads.
 
 
 ![downloads by version](sciwin_release.png)
@@ -38,11 +38,11 @@ SciWIn-Client currently has about 3270 overall downloads across all versions and
 | v0.4.0 | 153|
 | v0.3.0 | 167|
 | v0.2.0 | 153|
-| v0.1.0 | 188|
+| v0.1.0 | 190|
 
 
 ### Downloads by Operating System
-There are 1111 downloads of the Linux build, 746 downloads of the Windows build and 956 downloads of the macOS build.
+There are 1113 downloads of the Linux build, 746 downloads of the Windows build and 956 downloads of the macOS build.
 
 
 ![downloads by platform](sciwin_platform.png)
@@ -54,7 +54,7 @@ There are 1111 downloads of the Linux build, 746 downloads of the Windows build 
 | Linux (ARM64) | 470|
 | MacOS (x64) | 469|
 | Windows (x64) | 746|
-| Linux (x64) | 641|
+| Linux (x64) | 643|
 
 
 
@@ -98,7 +98,7 @@ There are 208 downloads of the Linux build, 171 downloads of the Windows build a
 
 
 ## Historical Download Chart
-The historical download chart below shows how the 4026 combined downloads across all tracked projects progressed over time, using the commited data of this repository.
+The historical download chart below shows how the 4028 combined downloads across all tracked projects progressed over time, using the commited data of this repository.
 
 
 ![downloads by date](history.png)
