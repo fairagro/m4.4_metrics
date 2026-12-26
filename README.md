@@ -8,7 +8,7 @@ The Metrics shown below have been calculated using the GitHub API for each of th
 SciWIn-Client helps users creating **Computational Workflows** in CWL. Detailed information about SciWIn-Client can be found in the [GitHub Repository](https://github.com/fairagro/sciwin).
 
 ### Downloads by Version
-SciWIn-Client currently has about 3566 overall downloads across all versions and operating systems. The latest version v2.0.1 currently has 177 downloads.
+SciWIn-Client currently has about 3568 overall downloads across all versions and operating systems. The latest version v2.0.1 currently has 179 downloads.
 
 
 ![downloads by version](sciwin_release.png)
@@ -16,7 +16,7 @@ SciWIn-Client currently has about 3566 overall downloads across all versions and
 
 | Version | Downloads |
 |---------|-----------|
-| v2.0.1 | 177|
+| v2.0.1 | 179|
 | v2.0.0 | 126|
 | v2.0.0-beta.5 | 115|
 | v2.0.0-beta.4 | 127|
@@ -42,7 +42,7 @@ SciWIn-Client currently has about 3566 overall downloads across all versions and
 
 
 ### Downloads by Operating System
-There are 1205 downloads of the Linux build, 810 downloads of the Windows build and 1048 downloads of the macOS build.
+There are 1205 downloads of the Linux build, 812 downloads of the Windows build and 1048 downloads of the macOS build.
 
 
 ![downloads by platform](sciwin_platform.png)
@@ -53,7 +53,7 @@ There are 1205 downloads of the Linux build, 810 downloads of the Windows build 
 | MacOS (ARM64) | 533|
 | Linux (ARM64) | 516|
 | MacOS (x64) | 515|
-| Windows (x64) | 810|
+| Windows (x64) | 812|
 | Linux (x64) | 689|
 
 
@@ -98,7 +98,7 @@ There are 232 downloads of the Linux build, 189 downloads of the Windows build a
 
 
 ## Historical Download Chart
-The historical download chart below shows how the 4410 combined downloads across all tracked projects progressed over time, using the commited data of this repository.
+The historical download chart below shows how the 4412 combined downloads across all tracked projects progressed over time, using the commited data of this repository.
 
 
 ![downloads by date](history.png)
